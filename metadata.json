@@ -1,0 +1,6 @@
+{
+  "name": "激闘高校球児！",
+  "description": "平成の不良漫画風・超派手野球ゲーム。能力振り分け・魔球・攻撃カットイン・デッドボール乱闘あり！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
